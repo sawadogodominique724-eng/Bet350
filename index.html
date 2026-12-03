@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BET350 - Sports</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+}
+header {
+  background: #101f35;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #d5a83c;
+}
+.logo {
+  color: #e6bd59;
+  font-size: 34px;
+  font-weight: bold;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  background: #152943;
+}
+nav a { color: white; text-decoration: none; }
+.hero {
+  text-align: center;
+  padding: 55px 20px;
+}
+.hero h1 { color: #e6bd59; font-size: 32px; }
+.hero p { color: #c5d1df; }
+h2 { color: #e6bd59; text-align: center; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+.card {
+  background: #142943;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #334966;
+}
+.card h3 { color: #e6bd59; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aab8c8;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BET350</div>
+  <p>LE MONDE DU SPORT</p>
+</header>
+
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#matchs">Matchs</a>
+  <a href="#resultats">Résultats</a>
+</nav>
+
+<section class="hero" id="accueil">
+  <h1>BIENVENUE SUR BET350</h1>
+  <p>Votre espace d'informations sportives.</p>
+  <p>Football • Actualités • Statistiques</p>
+</section>
+
+<h2 id="matchs">RENDEZ-VOUS SPORTIFS</h2>
+<section class="cards">
+  <div class="card">
+    <h3>⚽ Football</h3>
+    <p>Découvrez les rencontres sportives.</p>
+  </div>
+  <div class="card">
+    <h3>📊 Statistiques</h3>
+    <p>Consultez les informations des équipes.</p>
+  </div>
+  <div class="card" id="resultats">
+    <h3>🏆 Résultats</h3>
+    <p>Suivez les résultats des matchs.</p>
+  </div>
+</section>
+
+<footer>
+  BET350 © 2026 - Informations sportives
+</footer>
+
+</body>
+</html>
